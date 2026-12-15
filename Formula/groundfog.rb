@@ -3,7 +3,6 @@
 class Groundfog < Formula
   desc "Emulates Google Cloud locally and in CI"
   homepage "https://groundfog.dev"
-  version "0.20.0"
   license "Apache-2.0"
 
   on_macos do

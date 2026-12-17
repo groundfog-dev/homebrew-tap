@@ -7,23 +7,23 @@ class Groundfog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.20.0/groundfog-darwin-arm64"
-      sha256 "94e75a120cd665472691667dca98083125ad5c580ad8139c68a1b6c9aa219abb"
+      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.21.0/groundfog-darwin-arm64"
+      sha256 "f05c0865c985ae2ff242a145ce034776e85bd433d1e5b564f447c23d92710a36"
     end
     on_intel do
-      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.20.0/groundfog-darwin-amd64"
-      sha256 "9c1387b16caad2bc18a7abbafe7fac1f19f631d85a0bcfbdb675272e47835c67"
+      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.21.0/groundfog-darwin-amd64"
+      sha256 "1d3ddfad7fcd1f81030aed270c18f62710fb5ce708cc021b8b49267da5376db5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.20.0/groundfog-linux-arm64"
-      sha256 "488a7a881c55c1880059e539f930f9445b003e202f6414fc11d310276530df1b"
+      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.21.0/groundfog-linux-arm64"
+      sha256 "dc0ea61562fdaf1b21fb6c2133b27474a2f96bce3a1830ee4af52536495c5be4"
     end
     on_intel do
-      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.20.0/groundfog-linux-amd64"
-      sha256 "098869b818abcb99ee34e72ae4ffa3480385909454ad429450231d76d97fc62f"
+      url "https://github.com/groundfog-dev/groundfog/releases/download/v0.21.0/groundfog-linux-amd64"
+      sha256 "7306373a0e0ea29e4c42f6b412e7a458aa22a51e379d194fa5f47c8dd9e453f4"
     end
   end
 
